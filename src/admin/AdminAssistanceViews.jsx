@@ -191,7 +191,7 @@ export function AdminAssistanceDetailPage({ request, id, currentAdminProfileId, 
     <section className="admin-assistance-thread" aria-labelledby="admin-assistance-messages-title">
       <h2 id="admin-assistance-messages-title">{t('Exchanges with the customer')}</h2>
       {data.messages.length === 0 ? <p className="admin-assistance-muted">{t('No messages.')}</p> : <ol className="admin-assistance-message-list">{data.messages.map((message) => <li key={message.id} className={message.author_role === 'admin' ? 'is-admin' : 'is-customer'}>
-        <div><strong>{message.author_role === 'admin' ? 'Tany Support' : displayPerson(message.author, lang)}</strong><time dateTime={message.created_at}>{formatDate(message.created_at, lang)}</time></div><p>{message.content}</p>
+        <div><strong>{message.author_role === 'admin' ? t('Tany Support') : displayPerson(message.author, lang)}</strong><time dateTime={message.created_at}>{formatDate(message.created_at, lang)}</time></div><p>{message.content}</p>
       </li>)}</ol>}
       {canReply && <form className="admin-assistance-reply" onSubmit={(event) => { event.preventDefault(); void runAction(() => replyAdminAssistance(request, id, draft)) }}>
         <label htmlFor="admin-assistance-reply">{t('Reply to the customer')}</label><textarea id="admin-assistance-reply" value={draft} onChange={(event) => setDraft(event.target.value)} maxLength={10000} rows={4} required disabled={busy}/>

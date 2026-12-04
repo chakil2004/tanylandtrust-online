@@ -24,7 +24,6 @@ function AdminGlyph({ section }) {
     assistance: <><path d="M12 3a7.5 7.5 0 0 0-7.5 7.5c0 4.2 3.3 7.5 7.5 7.5h1.5l3.5 2v-3.5A7.5 7.5 0 0 0 12 3Z"/><path d="M9 10h6M9 13h4"/></>,
     users: <><circle cx="9" cy="8" r="3"/><path d="M3.5 20v-1.5A5.5 5.5 0 0 1 9 13h1M15 14l2 2 4-4"/></>,
     dashboard: <><rect x="3.5" y="3.5" width="7" height="7" rx="1"/><rect x="13.5" y="3.5" width="7" height="4" rx="1"/><rect x="13.5" y="9.5" width="7" height="11" rx="1"/><rect x="3.5" y="13.5" width="7" height="7" rx="1"/></>,
-    settings: <><circle cx="12" cy="12" r="3"/><path d="m19.4 15 .1.1 1 1.7-1.8 3.1-2-.5a7 7 0 0 1-1.6.9l-.5 2h-3.6l-.5-2a7 7 0 0 1-1.6-.9l-2 .5-1.8-3.1 1-1.7a7 7 0 0 1 0-1.9l-1-1.7 1.8-3.1 2 .5a7 7 0 0 1 1.6-.9l.5-2h3.6l.5 2a7 7 0 0 1 1.6.9l2-.5 1.8 3.1-1 1.7a7 7 0 0 1-.1 1.9Z" transform="translate(-1 -1) scale(.92)"/></>,
     account: <><circle cx="12" cy="8" r="3"/><path d="M5 20v-1.5A5.5 5.5 0 0 1 10.5 13h3A5.5 5.5 0 0 1 19 18.5V20"/></>,
     logout: <><path d="M10 17l5-5-5-5M15 12H3"/><path d="M12 3h7a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-7"/></>,
   }
@@ -133,9 +132,6 @@ function AdminSidebar({ activeSection, onLogout, localBackend, lang = 'en' }) {
         })}
       </nav>
       <div className="admin-sidebar-footer">
-        <button className="admin-sidebar-action" type="button" disabled aria-label={t('Settings unavailable until the admin API is available')}>
-          <AdminGlyph section="settings"/><span>{t('Settings')}</span>
-        </button>
         <button className="admin-sidebar-action" type="button" onClick={() => void onLogout()}>
           <AdminGlyph section="logout"/><span>{t('Log out')}</span>
         </button>

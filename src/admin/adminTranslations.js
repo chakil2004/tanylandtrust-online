@@ -79,6 +79,23 @@ Object.assign(FRENCH, {
   'The manual hide was removed. The sale category was not changed.': 'Le masquage manuel a \u00e9t\u00e9 retir\u00e9. La cat\u00e9gorie de vente n’a pas \u00e9t\u00e9 modifi\u00e9e.',
 })
 
+Object.assign(FRENCH, {
+  'Admin': 'Administrateur',
+  'Tany Support': 'Assistance Tany',
+  'Request': 'Demande',
+  'can reply.': 'peut r\u00e9pondre.',
+  'Reset filters': 'R\u00e9initialiser les filtres',
+  'Filtered to sell_category = to_sell.': 'Filtre appliqu\u00e9 : sell_category = to_sell.',
+  'Distinct parcels with a linked Marketplace message from': 'Parcelles distinctes ayant re\u00e7u un message Marketplace li\u00e9 du',
+  'to': 'au',
+  '(UTC, end exclusive).': '(UTC, borne de fin exclue).',
+  'Filtered to currently visible Marketplace parcels.': 'Filtre appliqu\u00e9 : parcelles actuellement visibles sur le Marketplace.',
+  'Filtered to manually hidden parcels.': 'Filtre appliqu\u00e9 : parcelles masqu\u00e9es manuellement.',
+  'Sort parcels': 'Trier les parcelles',
+  'Declared surface': 'Surface d\u00e9clar\u00e9e',
+  'Geometry area': 'Surface g\u00e9om\u00e9trique',
+})
+
 export function adminText(language, text) {
   return language === 'fr' ? (FRENCH[text] ?? text) : text
 }
