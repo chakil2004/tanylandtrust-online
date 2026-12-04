@@ -89,3 +89,18 @@ test('admin sidebar removes Settings while retaining logout', async () => {
   assert.doesNotMatch(source, /AdminGlyph section="settings"/)
   assert.match(source, /<AdminGlyph section="logout"\/><span>\{t\('Log out'\)\}<\/span>/)
 })
+
+test('profiles dashboard metric labels are translated in French and unchanged in English', () => {
+  const translations = [
+    ['Profiles currently present', 'Profils encore présents'],
+    [
+      'Profiles still present in public.profiles at the time of this dashboard snapshot.',
+      'Profils encore présents dans public.profiles au moment du relevé du tableau de bord.',
+    ],
+    ['Open list', 'Ouvrir la liste'],
+  ]
+  for (const [english, french] of translations) {
+    assert.equal(adminText('en', english), english)
+    assert.equal(adminText('fr', english), french)
+  }
+})

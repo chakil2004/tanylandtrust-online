@@ -94,6 +94,9 @@ Object.assign(FRENCH, {
   'Sort parcels': 'Trier les parcelles',
   'Declared surface': 'Surface d\u00e9clar\u00e9e',
   'Geometry area': 'Surface g\u00e9om\u00e9trique',
+  'Profiles currently present': 'Profils encore présents',
+  'Profiles still present in public.profiles at the time of this dashboard snapshot.': 'Profils encore présents dans public.profiles au moment du relevé du tableau de bord.',
+  'Open list': 'Ouvrir la liste',
 })
 
 export function adminText(language, text) {
